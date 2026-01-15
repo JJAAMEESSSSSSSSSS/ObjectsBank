@@ -2,7 +2,7 @@
 class customer {
     public $firstName;
     public $lastName;
-    public $accounts; // array of Account objects
+    public $accounts; 
 
     public function __construct($firstName, $lastName, $accounts = []) {
         $this->firstName = $firstName;
@@ -14,3 +14,4 @@ class customer {
         return $this->firstName . " " . $this->lastName;
     }
 }
+
